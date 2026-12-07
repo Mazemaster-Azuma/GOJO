@@ -292,7 +292,7 @@ function Hero({ onWatchTrailer }: { onWatchTrailer: () => void }) {
         <motion.div className="hero-visual" style={reduce ? {} : { y: yImage, scale: scaleImage }}>
           <div className="hero-character-glow" aria-hidden="true"></div><div className="hero-character-ring" aria-hidden="true"></div><div className="hero-character-frame" aria-hidden="true"></div>
           <motion.div className="hero-character-media" initial={reduce ? false : { opacity: 0, y: 40, scale: 1.02 }} animate={{ opacity: 1, y: 0, scale: 1 }} transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] as const, delay: 0.25 }}>
-            <img src={HERO_IMAGE} alt="Satoru Gojo in a cinematic pose with piercing blue eyes" className="hero-character-img" fetchPriority="high" decoding="async" onError={(e) => { const t = e.currentTarget; if (t.src !== HERO_FALLBACK) t.src = HERO_FALLBACK }} />
+            <img src={HERO_IMAGE} alt="Satoru Gojo in a cinematic pose with piercing blue eyes" className="hero-character-img" {...({ fetchpriority: 'high' } as Record<string, string>)} decoding="async" onError={(e) => { const t = e.currentTarget; if (t.src !== HERO_FALLBACK) t.src = HERO_FALLBACK }} />
             <div className="hero-character-media-overlay" aria-hidden="true"></div>
           </motion.div>
           <motion.div className="hero-floating-tag tag-status" initial={reduce ? false : { opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.9, delay: 1.1, ease: [0.22, 1, 0.36, 1] as const }}><span className="tag-label">Power Status</span><span className="tag-value">Limitless<small>âˆž</small></span></motion.div>
