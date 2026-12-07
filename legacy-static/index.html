@@ -1,0 +1,693 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Satoru Gojo — The Honored One. A cinematic character showcase from Jujutsu Kaisen." />
+  <title>Satoru Gojo | The Honored One — Character Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@400;700;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+  <noscript>
+    <style>
+      .loader { display: none !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+      body { cursor: auto !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <p class="loader-jp">無下限呪術</p>
+      <div class="loader-bar"><div class="loader-bar-fill" id="loaderFill"></div></div>
+      <p class="loader-name">SATORU GOJO</p>
+    </div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="custom-cursor" id="cursorRing" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-nav" id="siteNav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#home" data-scroll aria-label="Go to top">
+        <span class="nav-brand-mark">五</span>
+        <span class="nav-brand-name">GOJO <span>SATORU</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-scroll data-nav="home">Home</a>
+        <a href="#about" class="nav-link" data-scroll data-nav="about">About</a>
+        <a href="#abilities" class="nav-link" data-scroll data-nav="abilities">Abilities</a>
+        <a href="#gallery" class="nav-link" data-scroll data-nav="gallery">Gallery</a>
+        <a href="#story" class="nav-link" data-scroll data-nav="story">Story</a>
+      </nav>
+
+      <div class="nav-right">
+        <span class="nav-tag">Special Grade</span>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav-mobile" id="mobileNav">
+      <nav class="nav-mobile-inner" aria-label="Mobile navigation">
+        <a href="#home" class="nav-mobile-link" data-scroll><span class="nav-mobile-num">01</span><span class="nav-mobile-label">Home</span></a>
+        <a href="#about" class="nav-mobile-link" data-scroll><span class="nav-mobile-num">02</span><span class="nav-mobile-label">About</span></a>
+        <a href="#abilities" class="nav-mobile-link" data-scroll><span class="nav-mobile-num">03</span><span class="nav-mobile-label">Abilities</span></a>
+        <a href="#gallery" class="nav-mobile-link" data-scroll><span class="nav-mobile-num">04</span><span class="nav-mobile-label">Gallery</span></a>
+        <a href="#story" class="nav-mobile-link" data-scroll><span class="nav-mobile-num">05</span><span class="nav-mobile-label">Story</span></a>
+        <div class="nav-mobile-foot">
+          <span>呪術廻戦</span>
+          <span>Tokyo Jujutsu High</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <img class="hero-bg-image" src="https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?q=80&w=1800&auto=format&fit=crop" alt="" />
+        <div class="hero-gradient-overlay"></div>
+        <div class="fog fog-1"></div>
+        <div class="fog fog-2"></div>
+        <div class="particle-field" id="particleField"></div>
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="hero-content" id="heroContent">
+        <div class="hero-copy">
+          <div class="hero-kicker reveal is-visible">
+            <span class="hero-kicker-line"></span>
+            <span class="hero-kicker-text">Jujutsu Kaisen</span>
+            <span class="hero-kicker-tag">Special Grade Jujutsu Sorcerer</span>
+          </div>
+
+          <p class="hero-jp-name reveal is-visible" style="font-family:'Noto Sans JP',sans-serif;font-size:clamp(14px,1.8vw,20px);letter-spacing:0.45em;color:#9ab3c9;margin:0 0 14px 4px;font-weight:500;">五条 悟</p>
+
+          <h1 class="hero-name" aria-label="Satoru Gojo">
+            <span class="hero-name-first reveal is-visible">SATORU</span>
+            <span class="hero-name-last reveal is-visible">GOJO</span>
+          </h1>
+
+          <div class="hero-quote reveal is-visible">
+            <p>"Throughout Heaven and Earth, I alone am the honored one."</p>
+            <span>天上天下唯我独尊 — The Honored One</span>
+          </div>
+
+          <p class="hero-description reveal is-visible">
+            The strongest jujutsu sorcerer of the modern era. A man who bends space itself, Gojo stands at the pinnacle of the jujutsu world — a teacher, a protector, and an untouchable force of nature.
+          </p>
+
+          <div class="hero-actions reveal is-visible">
+            <button class="btn-primary magnetic" id="btnExplore" data-scroll-to="about" aria-label="Explore character profile">
+              <span>Explore Character</span>
+              <span class="btn-arrow" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </button>
+            <button class="btn-ghost magnetic" id="btnTrailer" aria-label="Watch trailer">
+              <span class="play-icon" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="6,4 20,12 6,20"/></svg>
+              </span>
+              <span>Watch Trailer</span>
+            </button>
+          </div>
+
+          <div class="hero-meta reveal is-visible">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Affiliation</span>
+              <span class="hero-meta-value">Tokyo Jujutsu High</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Technique</span>
+              <span class="hero-meta-value">Limitless + Six Eyes</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Status</span>
+              <span class="hero-meta-value">The Strongest</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" id="heroVisual">
+          <div class="hero-character-glow" aria-hidden="true"></div>
+          <div class="hero-character-ring" aria-hidden="true"></div>
+          <div class="hero-character-frame" aria-hidden="true"></div>
+
+          <img
+            src="https://images2.alphacoders.com/133/1330490.jpeg"
+            alt="Satoru Gojo in a cinematic pose with piercing blue eyes"
+            class="hero-character-img"
+            id="heroCharacterImg"
+            fetchpriority="high"
+            decoding="async"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1613376023733-0a73315d9b06?q=80&w=1600&auto=format&fit=crop';"
+          />
+
+          <div class="hero-floating-tag tag-status reveal is-visible">
+            <span class="tag-label">Power Status</span>
+            <span class="tag-value">Limitless<small>∞</small></span>
+          </div>
+
+          <div class="hero-floating-tag tag-domain reveal is-visible">
+            <span class="tag-label">Domain Expansion</span>
+            <span class="tag-value">Unlimited Void</span>
+          </div>
+
+          <div class="hero-vertical-text" aria-hidden="true">
+            <span class="line"></span>
+            <span class="jp-vertical">無下限呪術</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="hero-scroll-line"></span>
+        <span>Scroll</span>
+      </div>
+
+      <div class="hero-index" aria-hidden="true">
+        <span>01</span>
+        <span class="hero-index-line"></span>
+        <span>05</span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <span class="marquee-item"><span class="star">✦</span><strong>Limitless</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Six Eyes</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Hollow Purple</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Unlimited Void</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Special Grade</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Tokyo Jujutsu High</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>The Honored One</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Limitless</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Six Eyes</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Hollow Purple</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Unlimited Void</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Special Grade</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Tokyo Jujutsu High</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>The Honored One</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Limitless</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Six Eyes</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Hollow Purple</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Unlimited Void</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Special Grade</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>Tokyo Jujutsu High</strong></span>
+        <span class="marquee-item"><span class="star">✦</span><strong>The Honored One</strong></span>
+      </div>
+    </div>
+    <!-- ABOUT -->
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-image-wrap">
+            <img
+              class="about-image"
+              src="https://images4.alphacoders.com/133/1330458.jpeg"
+              alt="Satoru Gojo with an intense gaze in cinematic lighting"
+              loading="lazy"
+              decoding="async"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1601850494422-3cf14624b0b3?q=80&w=1200&auto=format&fit=crop';"
+            />
+            <div class="about-image-overlay"></div>
+            <div class="about-image-frame" aria-hidden="true"></div>
+            <div class="about-image-caption">
+              <span class="cap-jp">最強の呪術師</span>
+              <span class="cap-en">The Strongest Sorcerer</span>
+            </div>
+          </div>
+          <div class="about-stamp" aria-hidden="true">
+            <div class="about-stamp-inner">
+              <span class="stamp-big">SPECIAL</span>
+              <span class="stamp-small">Grade<br/>Sorcerer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="reveal">
+            <span class="section-label">02 / Character Profile</span>
+          </div>
+          <div class="reveal">
+            <div class="about-heading">
+              <h2 class="section-title" id="about-heading">
+                THE MAN BEHIND<br /><span class="stroke">THE BLINDFOLD</span>
+              </h2>
+            </div>
+          </div>
+          <p class="about-lead reveal">
+            Satoru Gojo is the defining force of the modern jujutsu world. Born with a once-in-centuries combination of power, he carries the weight of being untouchable — and chooses to use that power to reshape the future.
+          </p>
+          <p class="about-body reveal">
+            Beneath his playful arrogance lies a sharp mind and an unshakable will. Gojo is a mentor who believes in his students, a sorcerer who dismantles tradition, and a warrior whose presence alone changes the balance of every battle. He is not just strong — he is the standard.
+          </p>
+
+          <div class="profile-grid reveal" aria-label="Character details">
+            <div class="profile-item">
+              <span class="profile-label">Full Name</span>
+              <span class="profile-value">Satoru Gojo</span>
+            </div>
+            <div class="profile-item">
+              <span class="profile-label">Alias</span>
+              <span class="profile-value accent">The Strongest, The Honored One</span>
+            </div>
+            <div class="profile-item">
+              <span class="profile-label">Anime</span>
+              <span class="profile-value">Jujutsu Kaisen</span>
+            </div>
+            <div class="profile-item">
+              <span class="profile-label">Age</span>
+              <span class="profile-value">28</span>
+            </div>
+            <div class="profile-item">
+              <span class="profile-label">Height</span>
+              <span class="profile-value">190 cm (6'3")</span>
+            </div>
+            <div class="profile-item">
+              <span class="profile-label">Affiliation</span>
+              <span class="profile-value">Tokyo Jujutsu High</span>
+            </div>
+            <div class="profile-item">
+              <span class="profile-label">Grade</span>
+              <span class="profile-value accent">Special Grade</span>
+            </div>
+            <div class="profile-item">
+              <span class="profile-label">Born</span>
+              <span class="profile-value">December 7, 1989</span>
+            </div>
+          </div>
+
+          <div class="personality-block reveal">
+            <span class="personality-label">Personality</span>
+            <div class="personality-tags">
+              <span class="personality-tag">Charismatic</span>
+              <span class="personality-tag">Fearless</span>
+              <span class="personality-tag">Unconventional</span>
+              <span class="personality-tag">Playful</span>
+              <span class="personality-tag">Ruthless in Battle</span>
+              <span class="personality-tag">Protective Mentor</span>
+              <span class="personality-tag">Unapologetically Confident</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABILITIES -->
+    <section class="abilities-section" id="abilities" aria-labelledby="abilities-heading">
+      <div class="abilities-bg-text" aria-hidden="true">無限</div>
+      <div class="abilities-inner">
+        <div class="abilities-header">
+          <div class="abilities-header-left">
+            <div class="reveal"><span class="section-label">03 / Powers & Abilities</span></div>
+            <div class="reveal">
+              <h2 class="section-title" id="abilities-heading">
+                CURSED<br /><span class="accent">TECHNIQUE</span>
+              </h2>
+            </div>
+          </div>
+          <div class="abilities-header-right reveal">
+            <p>
+              A rare convergence of inherited technique and divine perception. Gojo's abilities don't just overpower opponents — they redefine what power means.
+            </p>
+          </div>
+        </div>
+
+        <div class="abilities-layout">
+          <div class="ability-cards">
+            <article class="ability-card reveal">
+              <div class="ability-card-glow" aria-hidden="true"></div>
+              <div class="ability-card-top">
+                <div class="ability-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18.178 8c-2.297 0-4.178 2.239-6.178 4 2 1.761 3.881 4 6.178 4 2.11 0 3.822-1.79 3.822-4s-1.712-4-3.822-4z"/><path d="M5.822 8C8.12 8 10 10.239 12 12c-2 1.761-3.88 4-6.178 4-2.11 0-3.822-1.79-3.822-4s1.712-4 3.822-4z"/></svg>
+                </div>
+                <span class="ability-index">01</span>
+              </div>
+              <h3 class="ability-name">Limitless</h3>
+              <p class="ability-jp">無下限呪術 / Mukagen</p>
+              <p class="ability-desc">An inherited technique that manipulates space at an atomic level. It brings the concept of infinity into reality, making direct attacks impossible to land.</p>
+            </article>
+
+            <article class="ability-card reveal">
+              <div class="ability-card-glow" aria-hidden="true"></div>
+              <div class="ability-card-top">
+                <div class="ability-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.8"/><circle cx="12" cy="12" r="0.8" fill="currentColor" stroke="none"/></svg>
+                </div>
+                <span class="ability-index">02</span>
+              </div>
+              <h3 class="ability-name">Six Eyes</h3>
+              <p class="ability-jp">六眼 / Rikugan</p>
+              <p class="ability-desc">A rare ocular jujutsu that grants extraordinary perception and near-zero cursed energy consumption, allowing Gojo to operate at an impossible efficiency.</p>
+            </article>
+
+            <article class="ability-card reveal">
+              <div class="ability-card-glow" aria-hidden="true"></div>
+              <div class="ability-card-top">
+                <div class="ability-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="3"/></svg>
+                </div>
+                <span class="ability-index">03</span>
+              </div>
+              <h3 class="ability-name">Hollow Purple</h3>
+              <p class="ability-jp">虚式 茈 / Kyoshiki: Murasaki</p>
+              <p class="ability-desc">A secret technique that merges attraction and repulsion, creating an imaginary mass that erases everything in its path from existence.</p>
+            </article>
+
+            <article class="ability-card reveal">
+              <div class="ability-card-glow" aria-hidden="true"></div>
+              <div class="ability-card-top">
+                <div class="ability-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="8" ry="3.2"/><path d="M12 4v16M4.5 9.5c2 .8 4.7 1.3 7.5 1.3s5.5-.5 7.5-1.3M4.5 14.5c2-.8 4.7-1.3 7.5-1.3s5.5.5 7.5 1.3"/></svg>
+                </div>
+                <span class="ability-index">04</span>
+              </div>
+              <h3 class="ability-name">Unlimited Void</h3>
+              <p class="ability-jp">無量空処 / Muryokusho</p>
+              <p class="ability-desc">A domain expansion that floods the target with infinite information, paralyzing their mind and body by forcing them to perceive everything at once.</p>
+            </article>
+          </div>
+
+          <div class="power-stats reveal">
+            <div class="power-stats-header">
+              <div>
+                <p class="power-stats-title">Power Analysis</p>
+                <p class="power-stats-sub">Combat profile / Special Grade assessment</p>
+              </div>
+              <div class="power-overall">
+                <span class="power-overall-label">Overall Rating</span>
+                <div class="power-overall-value">SSS<span>/SSS</span></div>
+              </div>
+            </div>
+
+            <div class="stat-list">
+              <div class="stat-row">
+                <div class="stat-row-top">
+                  <span class="stat-name">Cursed Energy</span>
+                  <span class="stat-val">100</span>
+                </div>
+                <div class="stat-track" aria-hidden="true"><div class="stat-fill" data-value="100"></div></div>
+              </div>
+              <div class="stat-row">
+                <div class="stat-row-top">
+                  <span class="stat-name">Combat Skill</span>
+                  <span class="stat-val">98</span>
+                </div>
+                <div class="stat-track" aria-hidden="true"><div class="stat-fill" data-value="98"></div></div>
+              </div>
+              <div class="stat-row">
+                <div class="stat-row-top">
+                  <span class="stat-name">Speed & Reflexes</span>
+                  <span class="stat-val">99</span>
+                </div>
+                <div class="stat-track" aria-hidden="true"><div class="stat-fill" data-value="99"></div></div>
+              </div>
+              <div class="stat-row">
+                <div class="stat-row-top">
+                  <span class="stat-name">Intelligence</span>
+                  <span class="stat-val">96</span>
+                </div>
+                <div class="stat-track" aria-hidden="true"><div class="stat-fill" data-value="96"></div></div>
+              </div>
+              <div class="stat-row">
+                <div class="stat-row-top">
+                  <span class="stat-name">Domain Mastery</span>
+                  <span class="stat-val">100</span>
+                </div>
+                <div class="stat-track" aria-hidden="true"><div class="stat-fill" data-value="100"></div></div>
+              </div>
+            </div>
+
+            <div class="power-note">
+              <span class="power-note-mark">呪</span>
+              <p><strong>Domain Expansion:</strong> Unlimited Void traps targets in a realm of infinite stimuli, rendering them immobile while Gojo moves freely within his own absolute space.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- GALLERY -->
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="gallery-inner">
+        <div class="gallery-header">
+          <div class="gallery-header-left">
+            <div class="reveal"><span class="section-label">04 / Visual Archive</span></div>
+            <div class="reveal">
+              <h2 class="section-title" id="gallery-heading">
+                THE FACE OF<br /><span class="stroke">INFINITY</span>
+              </h2>
+            </div>
+          </div>
+          <div class="gallery-header-right reveal">
+            <p>
+              Moments, moods, and manifestations of the strongest sorcerer. A visual record of power, calm, and absolute control.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item span-hero reveal" data-index="0" aria-label="Open image: The Honored One">
+            <img class="gallery-img" src="https://images2.alphacoders.com/133/1330490.jpeg" alt="Satoru Gojo with glowing blue eyes in a cinematic dark composition" loading="lazy" decoding="async" />
+            <div class="gallery-overlay">
+              <span class="gallery-caption-index">01 / Archive</span>
+              <p class="gallery-caption-title">The Honored One</p>
+              <span class="gallery-caption-sub">Limitless presence</span>
+            </div>
+            <span class="gallery-expand" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            </span>
+          </button>
+
+          <button class="gallery-item span-tall reveal" data-index="1" aria-label="Open image: Six Eyes Unveiled">
+            <img class="gallery-img" src="https://images.alphacoders.com/133/1330503.jpeg" alt="Satoru Gojo portrait with intense gaze and icy blue energy" loading="lazy" decoding="async" />
+            <div class="gallery-overlay">
+              <span class="gallery-caption-index">02 / Archive</span>
+              <p class="gallery-caption-title">Six Eyes Unveiled</p>
+              <span class="gallery-caption-sub">Perception beyond reality</span>
+            </div>
+            <span class="gallery-expand" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            </span>
+          </button>
+
+          <button class="gallery-item span-mid reveal" data-index="2" aria-label="Open image: Limitless">
+            <img class="gallery-img" src="https://images6.alphacoders.com/133/1330522.jpeg" alt="Satoru Gojo in a dynamic pose with cursed energy atmosphere" loading="lazy" decoding="async" />
+            <div class="gallery-overlay">
+              <span class="gallery-caption-index">03 / Archive</span>
+              <p class="gallery-caption-title">Limitless</p>
+              <span class="gallery-caption-sub">The space between</span>
+            </div>
+            <span class="gallery-expand" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            </span>
+          </button>
+
+          <button class="gallery-item span-small reveal" data-index="3" aria-label="Open image: The Strongest">
+            <img class="gallery-img" src="https://images8.alphacoders.com/134/1348853.jpeg" alt="Satoru Gojo close-up with a calm but dominant expression" loading="lazy" decoding="async" />
+            <div class="gallery-overlay">
+              <span class="gallery-caption-index">04 / Archive</span>
+              <p class="gallery-caption-title">The Strongest</p>
+              <span class="gallery-caption-sub">Calm before the storm</span>
+            </div>
+            <span class="gallery-expand" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            </span>
+          </button>
+
+          <button class="gallery-item span-wide reveal" data-index="4" aria-label="Open image: Hollow Purple">
+            <img class="gallery-img" src="https://images3.alphacoders.com/133/1330537.jpeg" alt="Satoru Gojo surrounded by violet and blue energy effects" loading="lazy" decoding="async" />
+            <div class="gallery-overlay">
+              <span class="gallery-caption-index">05 / Archive</span>
+              <p class="gallery-caption-title">Hollow Purple</p>
+              <span class="gallery-caption-sub">Imaginary mass, real destruction</span>
+            </div>
+            <span class="gallery-expand" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="story-section" id="story" aria-labelledby="story-heading">
+      <div class="story-inner">
+        <div class="story-header">
+          <div>
+            <div class="reveal"><span class="section-label">05 / Story & Legacy</span></div>
+            <div class="reveal">
+              <h2 class="section-title" id="story-heading">
+                ORIGIN OF<br /><span class="stroke">THE STRONGEST</span>
+              </h2>
+            </div>
+          </div>
+          <p class="story-header-lead reveal">
+            Every legend has a beginning. Gojo's story is one of inherited destiny, awakened power, and a choice to protect the future — even when standing alone at the top.
+          </p>
+        </div>
+
+        <div class="story-layout">
+          <div class="story-visual reveal">
+            <div class="story-visual-wrap">
+              <img class="story-visual-img" src="https://images7.alphacoders.com/133/1330511.jpeg" alt="Satoru Gojo in a dramatic cinematic composition" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?q=80&w=1200&auto=format&fit=crop';" />
+              <div class="story-visual-overlay"></div>
+              <div class="story-visual-line" aria-hidden="true"></div>
+              <div class="story-visual-content">
+                <p class="story-visual-quote">
+                  "Love is the most <span>twisted</span> curse of all."
+                </p>
+                <span class="story-visual-attr">Satoru Gojo / Jujutsu Kaisen</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <span class="timeline-era">Origin</span>
+              <h3 class="timeline-title">Born With the Impossible</h3>
+              <p class="timeline-text">Satoru Gojo was born into the prestigious Gojo clan as the first person in four hundred years to inherit both the Limitless technique and the Six Eyes. His birth alone shifted the balance of the jujutsu world — curses grew weaker, and the underworld took notice. From the very beginning, he was not just gifted; he was a phenomenon.</p>
+            </article>
+
+            <article class="timeline-item reveal">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <span class="timeline-era">Awakening</span>
+              <h3 class="timeline-title">The Honored One</h3>
+              <p class="timeline-text">During a near-fatal battle in his youth, Gojo pushed beyond his limits and awakened the true potential of his technique. In that moment of clarity, he understood the core of cursed energy and reversed it, achieving a state few sorcerers could even comprehend. It was then he embodied the words: "Throughout Heaven and Earth, I alone am the honored one."</p>
+            </article>
+
+            <article class="timeline-item reveal">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <span class="timeline-era">Philosophy</span>
+              <h3 class="timeline-title">A Teacher Who Changes the World</h3>
+              <p class="timeline-text">Rather than ruling the jujutsu world through fear, Gojo chose to reform it from within. As a teacher at Tokyo Jujutsu High, he dedicated himself to raising a new generation of sorcerers who could stand beside him — not beneath him. His goal was never just to be the strongest, but to make strength unnecessary.</p>
+            </article>
+
+            <article class="timeline-item reveal">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <span class="timeline-era">Legacy</span>
+              <h3 class="timeline-title">The Burden of Being the Strongest</h3>
+              <p class="timeline-text">Gojo's power made him a symbol, a shield, and a target. Allies relied on him. Enemies feared him. Yet behind the blindfold and the easy smile lived a man carrying the weight of an entire world. His legacy is not only defined by overwhelming power, but by the future he fought to protect.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE BANNER -->
+    <section class="quote-banner" aria-label="Quote">
+      <div class="quote-banner-bg" aria-hidden="true"></div>
+      <div class="quote-banner-inner">
+        <div class="reveal"><span class="quote-mark" aria-hidden="true">"</span></div>
+        <h2 class="quote-banner-text reveal">
+          WHEN YOU DIE,<br />YOU'LL BE <span class="highlight">ALONE.</span>
+        </h2>
+        <p class="quote-banner-sub reveal">
+          <span class="jp">「死ぬときは一人だよ」</span>
+          A reminder from the strongest: power can isolate, but purpose gives it meaning. Gojo fights not for glory — but for a world where the next generation can stand on their own.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-brand-name">SATORU <span>GOJO</span></p>
+        <p class="footer-brand-jp">五条 悟 — 無下限呪術</p>
+        <p class="footer-brand-tag">A cinematic character tribute experience inspired by Jujutsu Kaisen.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home" data-scroll>Home</a>
+        <a href="#about" data-scroll>About</a>
+        <a href="#abilities" data-scroll>Abilities</a>
+        <a href="#gallery" data-scroll>Gallery</a>
+        <a href="#story" data-scroll>Story</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Character Showcase. Fan-made tribute. Jujutsu Kaisen and its characters belong to Gege Akutami / Shueisha / MAPPA.</p>
+      <p class="footer-note">Designed with reverence for the strongest.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+    <div class="lightbox-content" id="lightboxContent">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+      <figure class="lightbox-figure">
+        <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+        <figcaption class="lightbox-caption">
+          <p class="lightbox-title" id="lightboxTitle"></p>
+          <p class="lightbox-sub" id="lightboxSub"></p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Trailer Modal -->
+  <div class="modal" id="trailerModal" role="dialog" aria-modal="true" aria-label="Trailer" aria-hidden="true">
+    <div class="modal-panel" id="trailerPanel">
+      <button class="modal-close" id="trailerClose" aria-label="Close trailer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div id="trailerMount" style="background:#000; aspect-ratio:16/9;"></div>
+      <div class="modal-note">
+        <span>Jujutsu Kaisen — Official Trailer (Crunchyroll Collection)</span>
+        <a href="https://www.youtube.com/watch?v=ynr6gnyu9NE" target="_blank" rel="noopener noreferrer">Open on YouTube</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Noise overlay -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <script>
+    // Safety: never let the loader trap the page if main.js fails to load.
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        var loader = document.getElementById('loader');
+        if (loader && !loader.classList.contains('hidden')) {
+          loader.classList.add('hidden');
+        }
+        // If app JS didn't initialize, make sure content is visible.
+        if (!window.__appInitialized) {
+          document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-visible'); });
+          document.body.style.cursor = 'auto';
+        }
+      }, 2200);
+    });
+  </script>
+  <script src="main.js" onerror="window.__appInitialized=false;document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('is-visible')});var l=document.getElementById('loader');if(l)l.classList.add('hidden');document.body.style.cursor='auto';"></script>
+</body>
+</html>
+
+
+
+
